@@ -8,7 +8,7 @@ top-level
 |                           packets                             |
 |                             ...                               |
 ```
-MAGIC 0xFF 0x66 0x66
+MAGIC 0xFF 0x66 0x66  
 VERSION 0x01
 
 packet
